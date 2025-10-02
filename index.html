@@ -1,0 +1,116 @@
+<head>
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+            rel="stylesheet">
+        <title>Em busca do éu dourado
+        </title>
+    </head>
+    <button class="btn-proximo" data-proximo="7">
+        <button class="btn-proximo" data-proximo="7">seguir pela cachoeira </button>
+        <button class="btn-proximo" data-proximo="7">seguir pela cachoeira </button>
+        <button class="btn-proximo" data-proximo="7">seguir pela cachoeira </button>guir pela cachoeira </button>
+    <button class="btn-proximo" data-proximo="7">seguir pela cachoeira </button>
+    <div class="passo" id="passo-1">
+        <p>mas meu avo queia muito que eu econtrar
+            <button class="btn-proximo" data-proximo="7">seguir pela cachoeira </button>ace esse tesouro entao desidi ir
+            nessa jordada
+        </p>
+        <button class="btn-proximo" data-proximo="3">procurar pistas </button>
+        <button class="btn-proximo" data-proximo="4">escutar como se chega la do vovo </button>
+    </div>
+    <button class="btn-proximo" data-proximo="7">seguir pela cachoeira </button>
+    <div class="passo" id="passo-2">
+        <p>em carta que o vovo me deu estava escrito que para encontrar o tesouro teria que ter o coração puro para
+            revlar o segredo do templo abandonado </p>
+        <button class="btn-proximo" data-proximo="5">procurar mais pistas </button>
+        <button class="btn-proximo" data-proximo="6">perguntar pro vovo como se chega la </button>
+    </div>
+    <div class="passo" id="passo-3">
+        <p>meu avo disse que em um vale escondido atraz de uma floresta dença avia uma cavernae le se encontrava o
+            éu dourado.</p>
+        <button class="btn-proximo" data-proxconst avanca=document.querySelectorAll('.btn-proximo');
+            avanca.forEach(button=> {
+            button.addEventListener('click', function(){
+            const atual = document.querySelector('.ativo');
+            const proximoPasso = 'passo-' + this.getAttribute('data-proximo');
+
+            atual.classList.remove('ativo');
+            document.getElementById(proximoPasso).classList.add('ativo');
+            })
+            })imo="7">ir atraz do tesouro </button>
+    </div>
+
+    <div class="passo" id="passo-4">
+        <img src="img/cenario-passo4-voltar-casa.png" alt="imagem voltando para casa e desitindo da aventura">
+        <p>mas nessa floreta avia muitos perigos escondidos armadilhas e criaturas mitologicas .</p>
+    </div>
+
+    <div class="passo" id="passo-5">
+        <p>mas decidi que ia enfrentar qualquer coisa para realizar o sonho do meu avo,mas o tesulro ficava do outro
+            lado do pais entao o vovo pegou todas as suas econimias e financiol a passagem.</p>
+        <button class="btn-proximo" data-proximo="7">ir para a aventura</button>
+    </div>
+
+    <div class="passo" id="passo-6">
+        <p>no meio da viagem conheci uma garota que tambem estava atraz do tesouro perdido entao desidi fazer
+            amizade.</p>
+        <button class="btn-proximo" data-proximo="8">convidar ela para ir junto</button>
+    </div>
+
+    <div class="passo" id="passo-7">
+        <p>No Amazonas, a busca pela cidade pconst avanca = document.querySelectorAll('.btn-proximo');
+
+            avanca.forEach(button => {
+            button.addEventListener('click', function(){
+            const atual = document.querySelector('.ativo');
+            const proximoPasso = 'passo-' + this.getAttribute('data-proximo');
+
+            atual.classList.remove('ativo');
+            document.getElementById(proximoPasso).classList.add('ativo');
+            })
+            })erdida se intensifica. Você se depara com um rio bifurcado.</p>
+        <button class="btn-proximo" data-proximo="9">Seguir pelo rio à esquerda</button>
+        <button class="btn-proximo" data-proximo="10">Seguir pelo rio à direita</button>
+    </div>
+
+    <div class="passo" id="passo-8">
+        <p>pela esquerda avia uma cachoeirae pela direita avia um ria cheio de crocodilos</p>
+        <button class="btn-proximo" data-proximo="7">seguir pela cachoeira </button>
+    </div>
+
+    <div class="passo" id="passo-9">
+        <p>na cachoeira nois despencamos com o impacto eu desmaiei qundo aordei nao sabioa aonde eu estava e nem
+            ainde minha parceira estava .</p>
+        <button class="btn-proximo" data-proximo="11">procurar parceira </button>
+    </div>
+
+    <div class="passo" id="passo-10">
+        <p.>depois de muito tempo de procura finalmente achei ele num banco de areia na beiro do rio </p.>
+        </p>
+        <button class="btn-proximo" data-proximo="12">gritar de longe </button>
+    </div>
+
+    <div class="passo" id="passo-11">
+        <img src="img/cenario-passo11-cidade-perdida.png" alt="encontrando uma cidade maravilhosa perdida no Amazonas">
+        <p>mas oe nois nao sabiamos era que do nosso lado avia otemplo perdido, entao noi entramos e descobrimos que
+            todas as lemdas eram mitos </p>
+    </div>
+
+    <div class="passo" id="passo-12">
+        <p>entao pegamos o tesouro e retornamospara e nossa cidade </p>.</p>
+        <button class="btn-proximo" data-proximo="11">entregar o tesolro pro vovo </button>
+    </div>
+    </main>
+    <script src="script.js"></script>
+    </body>
+
+    </html>
